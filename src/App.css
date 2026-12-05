@@ -1,0 +1,879 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap');
+
+:root {
+  --primary-navy: #0F172A;
+  --accent-yellow: #FDE047;
+  --accent-blue: #38BDF8;
+  --accent-orange: #F97316;
+  --accent-green: #10B981;
+  --bg-light: #F8FAFC;
+  --card-bg: #FFFFFF;
+  --text-main: #1E293B;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Tajawal', sans-serif;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-main);
+  direction: rtl;
+  text-align: right;
+}
+
+button {
+  font-family: 'Tajawal', sans-serif;
+}
+
+.navbar {
+  background-color: var(--primary-navy);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.brand-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cube-icon-box {
+  width: 42px;
+  height: 42px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.logo-container h1 {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--accent-yellow);
+  margin-bottom: 2px;
+}
+
+.logo-container p {
+  font-size: 12px;
+  color: #94A3B8;
+  font-weight: 400;
+}
+
+.english-title {
+  font-weight: 400;
+  color: #E2E8F0;
+  margin-right: 5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  background-color: var(--accent-yellow);
+  color: var(--primary-navy);
+}
+
+.main-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.page-card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+/* الصفحة الرئيسية */
+
+.hero-section-new {
+  background-color: var(--primary-navy);
+  color: white;
+  padding: 45px 30px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 35px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.2);
+}
+
+.hero-title {
+  font-size: 32px;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.hero-description {
+  font-size: 16px;
+  color: #94A3B8;
+  margin-bottom: 25px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.interactive-graphic-box {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 0 auto 25px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.start-btn-primary {
+  background-color: var(--accent-yellow);
+  color: var(--primary-navy);
+  border: none;
+  padding: 14px 40px;
+  font-size: 18px;
+  font-weight: 900;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(253, 224, 71, 0.4);
+  transition: 0.3s;
+}
+
+.start-btn-primary:hover {
+  transform: scale(1.03);
+  background-color: #facc15;
+}
+
+.features-heading {
+  color: var(--primary-navy);
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.feature-card-item {
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  text-align: right;
+  transition: 0.3s;
+}
+
+.feature-card-item:hover {
+  transform: translateY(-4px);
+}
+
+.card-pink {
+  background-color: #FDF2F8;
+  border: 1px solid #FBCFE8;
+}
+
+.card-green {
+  background-color: #F0FDF4;
+  border: 1px solid #BBF7D0;
+}
+
+.card-yellow {
+  background-color: #FEFCE8;
+  border: 1px solid #FEF08A;
+}
+
+.card-blue {
+  background-color: #F0F9FF;
+  border: 1px solid #BAE6FD;
+}
+
+.feature-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.feature-title-row h3 {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--primary-navy);
+}
+
+.feature-icon-circle {
+  font-size: 24px;
+}
+
+.feature-card-item p {
+  font-size: 14px;
+  color: #475569;
+  font-weight: 500;
+}
+
+/* الموديولات والبطاقات */
+
+.modules-intro {
+  margin-bottom: 25px;
+}
+
+.modules-intro h2 {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--primary-navy);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.modules-intro p {
+  font-size: 16px;
+  color: #475569;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card-item {
+  background: #F1F5F9;
+  padding: 22px;
+  border-radius: 14px;
+  border-right: 6px solid var(--accent-green);
+  transition: 0.3s;
+}
+
+.card-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.card-item h3 {
+  color: var(--primary-navy);
+  margin-bottom: 10px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.card-item p {
+  line-height: 1.8;
+  color: #475569;
+}
+
+.start-btn {
+  background-color: var(--accent-yellow);
+  color: var(--primary-navy);
+  border: none;
+  padding: 10px 25px;
+  font-size: 15px;
+  font-weight: 900;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #facc15;
+  transform: translateY(-2px);
+}
+
+/* تسجيل الدخول */
+
+.login-card {
+  max-width: 450px;
+  margin: 20px auto;
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  text-align: right;
+}
+
+.login-group {
+  margin-bottom: 15px;
+}
+
+.login-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin-bottom: 5px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #E2E8F0;
+  border-radius: 10px;
+  font-family: 'Tajawal', sans-serif;
+  font-size: 15px;
+  outline: none;
+}
+
+.login-input:focus {
+  border-color: var(--accent-blue);
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.cancel-login-btn {
+  display: block;
+  margin: 14px auto 0;
+  border: none;
+  background: transparent;
+  color: #64748B;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.logout-btn {
+  background-color: #EF4444;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* صفحة حساب الطالب */
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #E2E8F0;
+  padding-bottom: 20px;
+}
+
+.avatar-circle {
+  width: 75px;
+  height: 75px;
+  background-color: var(--primary-navy);
+  color: var(--accent-yellow);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 900;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.3);
+  flex-shrink: 0;
+}
+
+.badge {
+  background-color: var(--accent-green);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.profile-section {
+  margin-bottom: 25px;
+}
+
+.profile-section h3 {
+  color: var(--primary-navy);
+  margin-bottom: 10px;
+}
+
+.profile-section ul {
+  padding-right: 20px;
+  color: #475569;
+  line-height: 1.9;
+}
+
+.profile-section p {
+  color: #94A3B8;
+}
+
+/* صفحة الوحدة الأولى */
+
+.module-intro {
+  text-align: right;
+}
+
+.back-link {
+  background: transparent;
+  border: none;
+  color: #0284C7;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+.module-cover {
+  background: linear-gradient(135deg, #17233E, #245078);
+  color: white;
+  border-radius: 20px;
+  padding: 35px 25px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.module-cover > span {
+  display: inline-block;
+  background: #38BDF8;
+  color: #0F172A;
+  padding: 7px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.module-cover h2 {
+  font-size: 30px;
+  margin: 20px 0 10px;
+}
+
+.module-cover p {
+  color: #DBEAFE;
+  line-height: 1.8;
+}
+
+.module-emoji {
+  font-size: 48px;
+  margin-top: 18px;
+}
+
+.module-goals,
+.module-lessons {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.module-goals h3,
+.module-lessons h3 {
+  color: var(--primary-navy);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.module-goals p,
+.module-lessons > p {
+  color: #64748B;
+  line-height: 1.8;
+}
+
+.module-goals ul {
+  padding-right: 22px;
+  color: #334155;
+  line-height: 2.1;
+}
+
+.lesson-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-right: 5px solid #38BDF8;
+  border-radius: 14px;
+  margin-top: 16px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.lesson-card-icon {
+  font-size: 38px;
+  background: #E0F2FE;
+  border-radius: 12px;
+  padding: 10px;
+  flex-shrink: 0;
+}
+
+.lesson-card-content {
+  flex: 1;
+}
+
+.lesson-card-number {
+  color: #0284C7;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.lesson-card h4 {
+  color: var(--primary-navy);
+  font-size: 18px;
+  margin: 7px 0;
+}
+
+.lesson-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.lesson-card .start-btn {
+  margin-top: 12px;
+}
+
+.lesson-locked {
+  border-right-color: #CBD5E1;
+  opacity: 0.75;
+}
+
+.coming-soon {
+  display: inline-block;
+  background: #F1F5F9;
+  color: #64748B;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+/* صفحة الدرس الأول ولعبة الروبوت */
+
+.robot-game {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+
+.lesson-heading {
+  margin: 15px 0 25px;
+}
+
+.lesson-number {
+  color: #0284C7;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.lesson-heading h2 {
+  color: var(--primary-navy);
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.lesson-heading p {
+  color: #64748B;
+  line-height: 1.8;
+}
+
+.game-instruction {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 17px;
+  text-align: right;
+  margin-bottom: 22px;
+  color: #1E3A8A;
+  line-height: 1.8;
+}
+
+.game-instruction p {
+  margin: 5px 0;
+}
+
+.game-instruction small {
+  color: #475569;
+}
+
+.robot-board {
+  width: min(100%, 340px);
+  aspect-ratio: 1;
+  margin: 0 auto 25px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  padding: 8px;
+  background: #DBEAFE;
+  border-radius: 15px;
+}
+
+.robot-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 1px solid #BFDBFE;
+  border-radius: 8px;
+  font-size: clamp(19px, 5vw, 30px);
+}
+
+.game-subtitle {
+  color: var(--primary-navy);
+  margin-bottom: 15px;
+}
+
+.direction-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+}
+
+.direction-buttons button {
+  border: none;
+  border-radius: 10px;
+  background: #E0F2FE;
+  color: #075985;
+  padding: 12px 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.direction-buttons button:hover {
+  background: #BAE6FD;
+}
+
+.direction-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.commands-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 13px;
+  padding: 17px;
+  margin-top: 22px;
+  text-align: right;
+}
+
+.commands-box > strong {
+  color: var(--primary-navy);
+}
+
+.commands-box p {
+  color: #94A3B8;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.command-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.command-list button {
+  border: 1px solid #BAE6FD;
+  border-radius: 8px;
+  background: white;
+  color: #075985;
+  padding: 8px 11px;
+  cursor: pointer;
+}
+
+.game-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.run-game-btn,
+.reset-game-btn,
+.complete-lesson-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.run-game-btn {
+  background: #0284C7;
+  color: white;
+}
+
+.reset-game-btn {
+  background: #E2E8F0;
+  color: #334155;
+}
+
+.run-game-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.game-message {
+  background: #FFF7ED;
+  color: #9A3412;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 18px;
+  line-height: 1.8;
+}
+
+.success-message {
+  background: #DCFCE7;
+  color: #166534;
+}
+
+.complete-lesson-btn {
+  background: #16A34A;
+  color: white;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.lesson-explanation {
+  background: #F0F9FF;
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 25px;
+  text-align: right;
+  line-height: 1.9;
+}
+
+.lesson-explanation h3 {
+  color: #075985;
+  margin-bottom: 8px;
+}
+
+.lesson-explanation p {
+  color: #334155;
+}
+
+/* الشاشات الصغيرة والموبايل */
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 14px;
+    justify-content: center;
+  }
+
+  .brand-wrapper {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    width: 100%;
+    gap: 5px;
+  }
+
+  .nav-btn {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+
+  .main-container {
+    margin: 18px auto;
+    padding: 0 12px;
+  }
+
+  .page-card {
+    padding: 18px;
+  }
+
+  .hero-section-new {
+    padding: 30px 18px;
+  }
+
+  .hero-title {
+    font-size: 25px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modules-intro h2 {
+    font-size: 23px;
+  }
+
+  .module-cover {
+    padding: 28px 15px;
+  }
+
+  .module-cover h2 {
+    font-size: 24px;
+  }
+
+  .module-goals,
+  .module-lessons,
+  .robot-game {
+    padding: 16px;
+  }
+
+  .lesson-card {
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .lesson-card-icon {
+    font-size: 28px;
+    padding: 8px;
+  }
+
+  .direction-buttons button {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .profile-header {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .avatar-circle {
+    width: 58px;
+    height: 58px;
+    font-size: 21px;
+  }
+
+  .login-card {
+    padding: 22px;
+  }
+}
